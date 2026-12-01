@@ -10,7 +10,7 @@ for i in range(30):
     a=b
     b=next_number
 #2
-'''n= int(input("Enter the position(N):"))
+n= int(input("Enter the position(N):"))
 a=0
 b=1
 if n<0:
@@ -19,7 +19,7 @@ for i in range(n):
     next_number=a+b
     a=b
     b=next_number
-print("Fibonacci number at position",n,":",a)'''
+print("Fibonacci number at position",n,":",a)
 #3
 '''start=int(input("Enter starting position:"))
 end=int(input("Enter ending position:"))
