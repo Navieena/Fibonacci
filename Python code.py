@@ -21,7 +21,7 @@ for i in range(n):
     b=next_number
 print("Fibonacci number at position",n,":",a)
 #3
-'''start=int(input("Enter starting position:"))
+start=int(input("Enter starting position:"))
 end=int(input("Enter ending position:"))
 if start<0:
     print("Starting position cannot be negative")
@@ -37,4 +37,4 @@ else:
         next_number=a+b
         a=b
         b=next_number
-'''
+
